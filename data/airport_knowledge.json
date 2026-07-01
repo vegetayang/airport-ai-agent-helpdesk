@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Taxi Stand",
+    "category": "transport",
+    "tags": ["taxi", "cab", "pickup", "arrival", "arrivals", "transport", "ground transport", "出租车", "打车", "到达", "交通"],
+    "content_en": "Taxi stands are usually located outside the arrival halls. After collecting baggage and exiting customs, follow signs marked 'Taxi' or 'Ground Transport'. Airport staff can help if you are unsure.",
+    "content_zh": "出租车上车点通常位于到达大厅外。领取行李并通过海关后，请跟随 'Taxi' 或 'Ground Transport' 指示牌前往。如不确定，可向机场工作人员求助。"
+  },
+  {
+    "title": "MRT / Train to City",
+    "category": "transport",
+    "tags": ["mrt", "train", "city", "transport", "rail", "metro", "地铁", "火车", "市区", "交通"],
+    "content_en": "For train access, follow signs such as 'Train to City', 'MRT', or 'Ground Transport'. Exact routes depend on the terminal. This prototype uses sample airport information and does not provide real-time station updates.",
+    "content_zh": "前往地铁或市区列车时，请跟随 'Train to City'、'MRT' 或 'Ground Transport' 指示牌。具体路线取决于所在航站楼。本原型使用示例机场信息，不提供实时车站更新。"
+  },
+  {
+    "title": "Baggage Claim",
+    "category": "baggage",
+    "tags": ["baggage", "luggage", "belt", "claim", "arrival", "arrivals", "bag", "行李", "托运", "行李带", "领取"],
+    "content_en": "Baggage claim areas are located after immigration in the arrivals zone. Check the arrival flight display screens for the correct baggage belt number.",
+    "content_zh": "行李领取区通常位于入境检查之后的到达区域。请查看到达航班显示屏，确认对应的行李转盘号码。"
+  },
+  {
+    "title": "Toilets and Baby Care Rooms",
+    "category": "facilities",
+    "tags": ["toilet", "restroom", "washroom", "bathroom", "baby", "care", "nursing", "厕所", "洗手间", "卫生间", "母婴", "婴儿"],
+    "content_en": "Toilets are available near arrival halls, departure halls, baggage claim areas, and major public areas. Baby care rooms are commonly located near restrooms or family facilities.",
+    "content_zh": "厕所通常分布在到达大厅、出发大厅、行李领取区和主要公共区域附近。母婴室一般靠近洗手间或家庭服务设施区域。"
+  },
+  {
+    "title": "Terminal Transfer",
+    "category": "wayfinding",
+    "tags": ["terminal", "transfer", "gate", "walk", "shuttle", "connection", "航站楼", "转机", "换乘", "登机口", "接驳车"],
+    "content_en": "Passengers transferring between terminals should follow 'Transfer', 'Terminal Transfer', or gate direction signs. Depending on the terminal, transfer options may include walking routes, airport train, or shuttle bus. Passengers with tight connections should contact airport staff for help.",
+    "content_zh": "在航站楼之间转机或换乘时，请跟随 'Transfer'、'Terminal Transfer' 或登机口方向指示牌。根据不同航站楼，换乘方式可能包括步行通道、机场列车或接驳巴士。转机时间紧张的旅客应联系机场工作人员协助。"
+  },
+  {
+    "title": "Flight Information",
+    "category": "flight_info",
+    "tags": ["flight", "departure", "arrival", "delay", "gate", "boarding", "航班", "起飞", "到达", "延误", "登机口", "登机"],
+    "content_en": "Passengers should check official flight information display screens, airline notifications, or the airport's official flight information channel for real-time flight status, gate changes, delays, and boarding information. This prototype does not connect to real-time flight systems.",
+    "content_zh": "旅客应查看机场官方航班显示屏、航空公司通知或机场官方航班信息渠道，以确认实时航班状态、登机口变更、延误和登机信息。本原型不连接实时航班系统。"
+  },
+  {
+    "title": "Information Counter",
+    "category": "services",
+    "tags": ["information", "counter", "help", "service", "staff", "concierge", "咨询", "柜台", "服务", "工作人员", "帮助"],
+    "content_en": "Information counters and airport staff can help with complex passenger issues, directions, special assistance, lost items, and service enquiries. If the AI assistant is unsure, passengers should be directed to staff support.",
+    "content_zh": "机场咨询柜台和工作人员可以协助处理复杂旅客问题、方向指引、特殊协助、失物和服务咨询。如果 AI 助手不确定，应引导旅客联系人工支持。"
+  },
+  {
+    "title": "Lost Passport or Important Documents",
+    "category": "escalation",
+    "tags": ["lost passport", "passport", "document", "police", "embassy", "consulate", "护照", "证件", "丢失", "遗失", "大使馆", "警察"],
+    "content_en": "A lost passport or important travel document should be handled by human staff. The passenger should contact an airport information counter, airport police, airline staff, and the relevant embassy or consulate if needed.",
+    "content_zh": "护照或重要旅行证件遗失应由人工工作人员协助处理。旅客应联系机场咨询柜台、机场警务人员、航空公司工作人员，并在需要时联系相关大使馆或领事馆。"
+  },
+  {
+    "title": "Medical Help and Emergencies",
+    "category": "escalation",
+    "tags": ["medical", "emergency", "unwell", "sick", "hurt", "doctor", "ambulance", "医疗", "急救", "不舒服", "生病", "受伤", "医生", "救护车"],
+    "content_en": "Passengers who feel unwell or face a medical emergency should seek immediate help from airport staff or emergency services. The AI assistant should not attempt to diagnose medical conditions.",
+    "content_zh": "旅客如果身体不适或遇到医疗紧急情况，应立即联系机场工作人员或紧急服务。本 AI 助手不应尝试进行医学诊断。"
+  },
+  {
+    "title": "Security, Complaints, and Special Assistance",
+    "category": "escalation",
+    "tags": ["security", "complaint", "wheelchair", "elderly", "disabled", "special assistance", "mobility", "安全", "投诉", "轮椅", "老人", "残障", "特殊协助", "行动不便"],
+    "content_en": "Security issues, passenger complaints, wheelchair service, mobility support, or special assistance requests should be escalated to human airport or airline staff. The AI assistant can summarize the request and direct the passenger to staff or video concierge support.",
+    "content_zh": "安全问题、旅客投诉、轮椅服务、行动支持或特殊协助请求应升级给机场或航空公司的人工工作人员。本 AI 助手可以总结请求，并引导旅客联系工作人员或视频客服支持。"
+  }
+]
